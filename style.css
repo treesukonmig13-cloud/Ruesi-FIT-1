@@ -1,0 +1,168 @@
+/* --- การตั้งค่าพื้นฐานและฟอนต์ --- */
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Sarabun', sans-serif;
+    background-color: #ffecce;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- ส่วนหัว (Header) --- */
+.main-header {
+    display: flex;
+    justify-content: space-between; /* จัดองค์ประกอบให้กระจายตัว (ซ้าย, กลาง, ขวา) */
+    align-items: center; /* จัดให้อยู่กึ่งกลางแนวตั้ง */
+    background-color: #ffb44b;
+    padding: 1rem 2.5rem; /* ระยะห่างภายใน (บนล่าง, ซ้ายขวา) */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* เพิ่มเงาให้ดูมีมิติ */
+}
+
+/* --- โลโก้ --- */
+.logo-container img {
+    height: px; /* กำหนดความสูงของโลโก้ */
+    width: auto; /* ความกว้างจะปรับตามอัตโนมัติ */
+}
+
+/* --- เมนูนำทางหลัก --- */
+.main-nav ul {
+    list-style: none; /* ลบสัญลักษณ์ bullet */
+    display: flex; /* จัดเมนูเป็นแนวนอน */
+}
+
+.main-nav li {
+    margin: 0 20px; /* ระยะห่างระหว่างเมนู */
+}
+
+.main-nav a {
+    text-decoration: none; /* ลบเส้นใต้ลิงก์ */
+    color: #333;
+    font-weight: 700; /* ตัวหนา */
+    font-size: 1rem;
+    transition: color 0.3s ease; /* เพิ่มอนิเมชันตอน hover */
+}
+
+.main-nav a:hover {
+    color: hsl(25, 100%, 50%); /* เปลี่ยนสีเมื่อเอาเมาส์ไปชี้ */
+}
+
+/* --- ปุ่มและลิงก์ด้านขวา (User Actions) --- */
+.user-actions {
+    display: flex;
+    align-items: center; /* จัดให้อยู่กึ่งกลางแนวตั้ง */
+}
+
+.about-link {
+    text-decoration: none;
+    color: #333;
+    font-weight: 700;
+    margin-right: 25px; /* ระยะห่างจากปุ่มเข้าสู่ระบบ */
+    transition: color 0.3s ease;
+}
+
+.about-link:hover {
+    color: #ff6600;
+}
+
+.login-btn {
+    text-decoration: none;
+    background-color: #ff6600;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+.login-btn:hover {
+    background-color: #ff6600; /* สีเข้มขึ้นเมื่อ hover */
+}
+
+/* --- เนื้อหาตัวอย่าง --- */
+.welcome-section {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+/* --- ส่วนเนื้อหาหลักและกล่องข้อความ --- */
+main {
+    padding: 2rem 1rem; /* เพิ่มระยะห่างรอบๆ เนื้อหาหลัก */
+}
+
+.feature-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 2rem 2.5rem; /* ระยะห่างภายในกล่อง */
+    max-width: 800px; /* จำกัดความกว้างสูงสุด */
+    margin: 2rem auto; /* เว้นระยะห่างระหว่างกล่อง และจัดให้อยู่กึ่งกลาง */
+    text-align: center; /* จัดข้อความและปุ่มให้อยู่กึ่งกลาง */
+}
+
+.feature-card h2 {
+    font-size: 2rem;
+    color: #0056b3; /* สีน้ำเงินเข้ม */
+    margin-bottom: 1rem;
+}
+
+.feature-card p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.7;
+}
+
+/* --- ปุ่ม Call to Action "เริ่มกันเลย" --- */
+.cta-button {
+    display: inline-block; /* ทำให้กำหนด margin, padding ได้ */
+    background-color: #28a745; /* สีเขียว */
+    color: #ffffff;
+    padding: 12px 30px;
+    margin-top: 1rem; /* ระยะห่างจากข้อความด้านบน */
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+.cta-button:hover {
+    background-color: #218838; /* สีเขียวเข้มขึ้น */
+    transform: translateY(-3px); /* ขยับขึ้นเล็กน้อยเมื่อ hover */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* --- แถบความคืบหน้า "ระดับไฟฤาษี" --- */
+.progress-bar-container {
+    background-color: #e9ecef;
+    border-radius: 15px;
+    height: 30px;
+    margin-top: 1.5rem;
+    overflow: hidden; /* ซ่อนส่วนที่เกินจากขอบโค้ง */
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #ffc107, #fd7e14); /* ไล่สีเหลืองไปส้ม */
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: width 0.5s ease-in-out; /* ทำให้การเปลี่ยนแปลงความกว้างสมูท */
+}
+main {
+    padding: 1rem 1rem; /* ลดระยะห่างด้านบนและล่างของพื้นที่เนื้อหาทั้งหมด */
+}
+
+.feature-card {
+    margin: 1rem auto; /* ลดระยะห่างด้านบนและล่างของกล่องข้อความ */
+}
